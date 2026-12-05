@@ -1,7 +1,3 @@
-# Bắt đầu trong 15 phút
-
-Hướng dẫn này dành cho người mới hoàn toàn. Bạn không cần biết code. Mục tiêu là dùng AI để làm một bài Facebook rõ ràng, đúng giọng và ít "mùi AI" hơn.
-
 ## Bước 1: Cài bộ skill
 
 Nếu repo đã có trên GitHub, mở Claude Desktop hoặc claude.ai/code:
