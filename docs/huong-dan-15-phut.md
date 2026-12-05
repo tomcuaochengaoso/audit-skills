@@ -2,7 +2,7 @@
 
 Hướng dẫn này dành cho người mới hoàn toàn. Bạn không cần biết code. Mục tiêu là dùng AI để làm một bài Facebook rõ ràng, đúng giọng và ít "mùi AI" hơn.
 
-## 0–3 phút: Cài bộ skill
+## Bước 1: Cài bộ skill
 
 Nếu repo đã có trên GitHub, mở Claude Desktop hoặc claude.ai/code:
 
@@ -13,7 +13,7 @@ Nếu repo đã có trên GitHub, mở Claude Desktop hoặc claude.ai/code:
 
 Nếu bạn dùng Claude Code, xem phần **Cài đặt** trong [README](../README.md).
 
-## 3–6 phút: Chuẩn bị thông tin cho AI
+## Bước 2: Chuẩn bị thông tin cho AI
 
 AI càng có nguyên liệu thật thì bài càng tốt. Tạo hoặc dán 3 thứ này vào chat:
 
@@ -28,7 +28,7 @@ Thông tin thật: giá 39.000đ, bán từ thứ Sáu đến Chủ nhật, số
 
 Đừng đưa số liệu, review hay lời hứa mà bạn không chắc là thật.
 
-## 6–10 phút: Viết bài đầu tiên
+## Bước 3: Viết bài đầu tiên
 
 Dán prompt này vào Claude:
 
@@ -48,7 +48,7 @@ Bạn không bắt buộc phải gõ tên skill. Nếu muốn gọi chính xác,
 Use $hook-rewriter and $ab-variant-generator.
 ```
 
-## 10–13 phút: Kiểm tra bài trước khi đăng
+## Bước 4: Kiểm tra bài trước khi đăng
 
 Chọn phiên bản bạn thích, rồi dán tiếp:
 
@@ -67,7 +67,7 @@ Use $tone-risk-check and $facebook-compliance-check.
 Kiểm tra câu nào có thể bị hiểu sai, claim nào quá đà và đề xuất bản sửa an toàn hơn.
 ```
 
-## 13–15 phút: Đăng và học cho bài sau
+## Bước 5: Đăng và học cho bài sau
 
 Đọc lại 4 câu trước khi đăng:
 
