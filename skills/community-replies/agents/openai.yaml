@@ -1,0 +1,4 @@
+interface:
+  display_name: "community-replies"
+  short_description: "Facebook content workflow"
+  default_prompt: "Use $community-replies for this Facebook content task."

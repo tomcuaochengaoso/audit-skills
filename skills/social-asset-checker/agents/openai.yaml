@@ -1,0 +1,4 @@
+interface:
+  display_name: "social-asset-checker"
+  short_description: "Facebook content workflow"
+  default_prompt: "Use $social-asset-checker for this Facebook content task."

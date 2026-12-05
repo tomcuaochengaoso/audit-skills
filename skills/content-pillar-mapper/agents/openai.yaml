@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Pillar Mapper"
+  short_description: "Gắn trụ nội dung và phát hiện lặp"
+  default_prompt: "Use $content-pillar-mapper to classify these posts into pillars."

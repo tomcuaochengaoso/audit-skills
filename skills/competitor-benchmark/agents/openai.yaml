@@ -1,0 +1,4 @@
+interface:
+  display_name: "competitor-benchmark"
+  short_description: "Facebook content workflow"
+  default_prompt: "Use $competitor-benchmark for this Facebook content task."

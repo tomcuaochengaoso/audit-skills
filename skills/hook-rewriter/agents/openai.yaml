@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hook Rewriter"
+  short_description: "Viết lại mở bài Facebook cuốn hút"
+  default_prompt: "Use $hook-rewriter to create stronger opening hooks for this post."

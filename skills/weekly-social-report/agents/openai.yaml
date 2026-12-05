@@ -1,0 +1,4 @@
+interface:
+  display_name: "weekly-social-report"
+  short_description: "Facebook content workflow"
+  default_prompt: "Use $weekly-social-report for this Facebook content task."

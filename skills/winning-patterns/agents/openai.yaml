@@ -1,0 +1,4 @@
+interface:
+  display_name: "Winning Patterns"
+  short_description: "Rút pattern tái sử dụng từ bài top"
+  default_prompt: "Use $winning-patterns to build a swipe file from these top posts."

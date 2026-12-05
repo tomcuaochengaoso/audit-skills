@@ -1,0 +1,4 @@
+interface:
+  display_name: "content-autopsy"
+  short_description: "Facebook content workflow"
+  default_prompt: "Use $content-autopsy for this Facebook content task."

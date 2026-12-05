@@ -1,0 +1,4 @@
+interface:
+  display_name: "Post Performance Audit"
+  short_description: "Xếp hạng bài theo lift và share rate"
+  default_prompt: "Use $post-performance-audit to rank these posts against their baseline."

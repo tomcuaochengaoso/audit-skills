@@ -1,0 +1,4 @@
+interface:
+  display_name: "social-engagement-roi"
+  short_description: "Facebook content workflow"
+  default_prompt: "Use $social-engagement-roi for this Facebook content task."

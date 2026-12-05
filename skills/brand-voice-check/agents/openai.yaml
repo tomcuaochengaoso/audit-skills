@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Voice Check"
+  short_description: "So bài với giọng thương hiệu Việt"
+  default_prompt: "Use $brand-voice-check to review this caption against our tone-of-voice file."

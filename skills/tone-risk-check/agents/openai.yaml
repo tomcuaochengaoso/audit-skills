@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tone and Risk Check"
+  short_description: "Nhận diện ẩn ý và rủi ro hiểu sai"
+  default_prompt: "Use $tone-risk-check to assess tone and misinterpretation risk in this post."

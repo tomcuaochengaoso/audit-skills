@@ -1,0 +1,4 @@
+interface:
+  display_name: "Caption Preview"
+  short_description: "Tối ưu 150 ký tự đầu caption"
+  default_prompt: "Use $facebook-caption-preview to inspect this caption before Xem thêm."

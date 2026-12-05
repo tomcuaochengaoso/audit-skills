@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook Humanizer"
+  short_description: "Gỡ văn AI, giữ đúng giọng thương hiệu"
+  default_prompt: "Use $facebook-humanizer to humanize this Vietnamese Facebook caption."

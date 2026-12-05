@@ -1,0 +1,4 @@
+interface:
+  display_name: "facebook-compliance-check"
+  short_description: "Facebook content workflow"
+  default_prompt: "Use $facebook-compliance-check for this Facebook content task."

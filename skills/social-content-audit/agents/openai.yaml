@@ -1,0 +1,4 @@
+interface:
+  display_name: "social-content-audit"
+  short_description: "Facebook content workflow"
+  default_prompt: "Use $social-content-audit for this Facebook content task."

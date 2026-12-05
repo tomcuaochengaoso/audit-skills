@@ -1,0 +1,4 @@
+interface:
+  display_name: "A/B Variant Generator"
+  short_description: "Tạo biến thể hook và CTA để test"
+  default_prompt: "Use $ab-variant-generator to create hook and CTA variants for this post."
